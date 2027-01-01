@@ -15,11 +15,11 @@
             "id": 11851957,
             "language": "C#",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-30T22:00:14Z",
-            "open_issues": 67,
+            "last_commit": "2026-12-30T20:44:12Z",
+            "open_issues": 68,
             "owner": "SteamRE",
             "repo": "DepotDownloader",
-            "stars": 3570,
+            "stars": 3652,
             "topics": [
               "c-sharp",
               "steam",
@@ -65,7 +65,7 @@
             "open_issues": 0,
             "owner": "GAMMACASE",
             "repo": "Source2SchemaDumper",
-            "stars": 28,
+            "stars": 30,
             "topics": [
               "cpp",
               "cs2",
@@ -129,13 +129,13 @@
             "description": "CounterStrikeSharp allows you to write server plugins in C# for Counter-Strike 2/Source2/CS2",
             "homepage": "https://docs.cssharp.dev",
             "id": 700750483,
-            "language": "C#",
+            "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T08:18:24Z",
-            "open_issues": 128,
+            "last_commit": "2026-12-17T08:14:01Z",
+            "open_issues": 126,
             "owner": "roflmuffin",
             "repo": "CounterStrikeSharp",
-            "stars": 1409,
+            "stars": 1420,
             "topics": [
               "counter-strike-2",
               "cs2",
@@ -157,11 +157,11 @@
             "id": 20146565,
             "language": "Pascal",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T01:13:36Z",
-            "open_issues": 21,
+            "last_commit": "2026-12-31T03:22:03Z",
+            "open_issues": 23,
             "owner": "alliedmodders",
             "repo": "metamod-source",
-            "stars": 583,
+            "stars": 588,
             "topics": [
               "hacktoberfest",
               "metamod",
@@ -183,11 +183,11 @@
             "id": 1036227312,
             "language": "C#",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T21:06:35Z",
+            "last_commit": "2026-12-31T18:28:56Z",
             "open_issues": 0,
             "owner": "swiftly-solution",
             "repo": "swiftlys2",
-            "stars": 124,
+            "stars": 128,
             "topics": []
           },
           "first_seen": "2026-08-28T21:11:37.915Z"
@@ -204,8 +204,8 @@
             "id": 981085694,
             "language": "C#",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-26T21:18:39Z",
-            "open_issues": 10,
+            "last_commit": "2026-12-30T12:08:06Z",
+            "open_issues": 11,
             "owner": "Kxnrl",
             "repo": "modsharp-public",
             "stars": 117,
@@ -243,7 +243,7 @@
             "open_issues": 2,
             "owner": "untrustedmodders",
             "repo": "plugify",
-            "stars": 89,
+            "stars": 91,
             "topics": [
               "cpp",
               "cpp20",
@@ -286,7 +286,7 @@
             "open_issues": 5,
             "owner": "perilouswithadollarsign",
             "repo": "cstrike15_src",
-            "stars": 1684,
+            "stars": 1692,
             "topics": [
               "cplusplus",
               "csgo",
@@ -308,11 +308,11 @@
             "id": 76163822,
             "language": "Slang",
             "license": null,
-            "last_commit": "2026-12-01T01:01:49Z",
+            "last_commit": "2026-12-17T02:17:22Z",
             "open_issues": 0,
             "owner": "SteamTracking",
             "repo": "GameTracking-CS2",
-            "stars": 987,
+            "stars": 995,
             "topics": [
               "csgo",
               "protobuf",
@@ -334,11 +334,11 @@
             "id": 76163822,
             "language": "Slang",
             "license": null,
-            "last_commit": "2026-12-01T01:01:49Z",
+            "last_commit": "2026-12-17T02:17:22Z",
             "open_issues": 0,
             "owner": "SteamTracking",
             "repo": "GameTracking-CS2",
-            "stars": 987,
+            "stars": 995,
             "topics": [
               "csgo",
               "protobuf",
@@ -360,11 +360,11 @@
             "id": 76163822,
             "language": "Slang",
             "license": null,
-            "last_commit": "2026-12-01T01:01:49Z",
+            "last_commit": "2026-12-17T02:17:22Z",
             "open_issues": 0,
             "owner": "SteamTracking",
             "repo": "GameTracking-CS2",
-            "stars": 987,
+            "stars": 995,
             "topics": [
               "csgo",
               "protobuf",
@@ -386,11 +386,11 @@
             "id": 76163822,
             "language": "Slang",
             "license": null,
-            "last_commit": "2026-12-01T01:01:49Z",
+            "last_commit": "2026-12-17T02:17:22Z",
             "open_issues": 0,
             "owner": "SteamTracking",
             "repo": "GameTracking-CS2",
-            "stars": 987,
+            "stars": 995,
             "topics": [
               "csgo",
               "protobuf",
@@ -412,11 +412,11 @@
             "id": 76163822,
             "language": "Slang",
             "license": null,
-            "last_commit": "2026-12-01T01:01:49Z",
+            "last_commit": "2026-12-17T02:17:22Z",
             "open_issues": 0,
             "owner": "SteamTracking",
             "repo": "GameTracking-CS2",
-            "stars": 987,
+            "stars": 995,
             "topics": [
               "csgo",
               "protobuf",
@@ -438,8 +438,8 @@
             "id": 20148756,
             "language": "C++",
             "license": null,
-            "last_commit": "2026-11-24T01:33:01Z",
-            "open_issues": 11,
+            "last_commit": "2026-12-31T05:33:09Z",
+            "open_issues": 4,
             "owner": "alliedmodders",
             "repo": "hl2sdk",
             "stars": 471,
@@ -468,7 +468,7 @@
             "open_issues": 16,
             "owner": "Wend4r",
             "repo": "sourcesdk",
-            "stars": 48,
+            "stars": 50,
             "topics": [
               "cmake",
               "cs2",
@@ -484,6 +484,40 @@
             ]
           },
           "first_seen": "2026-08-28T21:11:37.915Z"
+        },
+        {
+          "node_type": "item",
+          "title": "CS2 Toolkit",
+          "description": "Open-source TypeScript libraries and versioned JSON snapshots for CS2 map calibrations, weapon/economy metadata, WebGL 2 live/replay radar rendering, and zero-dependency GSI parsing/receiving.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Shared Counter-Strike 2 developer infrastructure: versioned game data, radar assets, WebGL 2 radar, and GSI.",
+            "homepage": null,
+            "id": 1476408666,
+            "language": "TypeScript",
+            "license": "Apache-2.0",
+            "last_commit": "2026-12-30T20:33:16Z",
+            "open_issues": 2,
+            "owner": "Starfie1d1272",
+            "repo": "cs2-toolkit",
+            "stars": 2,
+            "topics": [
+              "counter-strike",
+              "counter-strike-2",
+              "cs2",
+              "demo-analysis",
+              "esports",
+              "game-data",
+              "game-state-integration",
+              "gsi",
+              "monorepo",
+              "radar",
+              "typescript",
+              "webgl2"
+            ]
+          },
+          "first_seen": "2027-01-01T18:15:47.776Z"
         }
       ],
       "title": "Development Resources"
@@ -496,7 +530,7 @@
             {
               "node_type": "item",
               "title": "Source2ZE/CS2Fixes",
-              "description": "⭐ 363 ⏱️ updated 2 days ago A plugin with tons of fixes and features aimed but not limited to zombie escape.",
+              "description": "⭐ 364 ⏱️ updated 1 week ago A plugin with tons of fixes and features aimed but not limited to zombie escape.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -505,11 +539,11 @@
                 "id": 695646152,
                 "language": "C++",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T05:19:50Z",
-                "open_issues": 11,
+                "last_commit": "2026-12-22T02:13:44Z",
+                "open_issues": 13,
                 "owner": "Source2ZE",
                 "repo": "CS2Fixes",
-                "stars": 363,
+                "stars": 364,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:11:37.915Z"
@@ -517,7 +551,7 @@
             {
               "node_type": "item",
               "title": "KZGlobalTeam/cs2kz-metamod",
-              "description": "⭐ 212 ⏱️ updated 2 days ago KZ plugin for cs2. WIP, not ready for release.",
+              "description": "⭐ 212 ⏱️ updated 1 day ago KZ plugin for cs2. WIP, not ready for release.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -526,8 +560,8 @@
                 "id": 700560333,
                 "language": "C++",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-12-02T07:46:44Z",
-                "open_issues": 23,
+                "last_commit": "2027-01-01T17:41:18Z",
+                "open_issues": 18,
                 "owner": "KZGlobalTeam",
                 "repo": "cs2kz-metamod",
                 "stars": 212,
@@ -545,7 +579,7 @@
             {
               "node_type": "item",
               "title": "Source2ZE/MultiAddonManager",
-              "description": "⭐ 139 ⏱️ updated 1 week ago A plugin that allows you to use multiple workshop addons at once and have clients download them.",
+              "description": "⭐ 140 ⏱️ updated 1 month ago A plugin that allows you to use multiple workshop addons at once and have clients download them.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -555,10 +589,10 @@
                 "language": "C++",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-24T09:43:00Z",
-                "open_issues": 9,
+                "open_issues": 10,
                 "owner": "Source2ZE",
                 "repo": "MultiAddonManager",
-                "stars": 139,
+                "stars": 140,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:11:37.915Z"
@@ -566,7 +600,7 @@
             {
               "node_type": "item",
               "title": "Source2ZE/ServerListPlayersFix",
-              "description": "⭐ 70 ⏱️ updated 1 week ago Populates the user information inside the steam api, as a result this fixes the players not showing up in the server browser.",
+              "description": "⭐ 70 ⏱️ updated 1 month ago Populates the user information inside the steam api, as a result this fixes the players not showing up in the server browser.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -587,7 +621,7 @@
             {
               "node_type": "item",
               "title": "Source2ZE/CleanerCS2",
-              "description": "⭐ 68 ⏱️ updated 6 days ago A simple plugin that allows you to filter out console prints with regular expressions.",
+              "description": "⭐ 67 ⏱️ updated 1 month ago A simple plugin that allows you to filter out console prints with regular expressions.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -600,7 +634,7 @@
                 "open_issues": 0,
                 "owner": "Source2ZE",
                 "repo": "CleanerCS2",
-                "stars": 68,
+                "stars": 67,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:11:37.915Z"
@@ -608,7 +642,7 @@
             {
               "node_type": "item",
               "title": "Source2ZE/CS2ServerGUI",
-              "description": "⭐ 67 ⏱️ updated 1 month ago A plugin that shows entities, net messages, events and etc with a GUI.",
+              "description": "⭐ 66 ⏱️ updated 2 months ago A plugin that shows entities, net messages, events and etc with a GUI.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -621,7 +655,7 @@
                 "open_issues": 0,
                 "owner": "Source2ZE",
                 "repo": "CS2ServerGUI",
-                "stars": 67,
+                "stars": 66,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:11:37.915Z"
@@ -629,7 +663,7 @@
             {
               "node_type": "item",
               "title": "Source2ZE/MovementUnlocker",
-              "description": "⭐ 65 ⏱️ updated 2 months ago A plugin that removes the max speed limitation from players on the ground, feels like CS:S. Useful for zombie knockback, several movement gamemodes, or just easier bhop.",
+              "description": "⭐ 65 ⏱️ updated 3 months ago A plugin that removes the max speed limitation from players on the ground, feels like CS:S. Useful for zombie knockback, several movement gamemodes, or just easier bhop.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -650,7 +684,7 @@
             {
               "node_type": "item",
               "title": "Salvatore-Als/cs2-fake-rcon",
-              "description": "⭐ 64 ⏱️ updated 1 week ago Fakercon adds the fake_rcon_password and fake_rcon commands because Valve has not integrated the original command into the game (or it is broken).",
+              "description": "⭐ 64 ⏱️ updated 1 month ago Fakercon adds the fake_rcon_password and fake_rcon commands because Valve has not integrated the original command into the game (or it is broken).",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -671,7 +705,7 @@
             {
               "node_type": "item",
               "title": "Source2ZE/StripperCS2",
-              "description": "⭐ 57 ⏱️ updated 2 months ago A plugin that allows server operators to manage map lump data similarly to how Stripper:Source worked.",
+              "description": "⭐ 58 ⏱️ updated 3 months ago A plugin that allows server operators to manage map lump data similarly to how Stripper:Source worked.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -684,7 +718,7 @@
                 "open_issues": 0,
                 "owner": "Source2ZE",
                 "repo": "StripperCS2",
-                "stars": 57,
+                "stars": 58,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:11:37.915Z"
@@ -692,7 +726,7 @@
             {
               "node_type": "item",
               "title": "Cruze03/FakeRanks-RevealAll",
-              "description": "⭐ 54 ⏱️ updated 5 days ago A metamod plugin that reveals ranks of all players in server for player who presses tab.",
+              "description": "⭐ 54 ⏱️ updated 1 month ago A metamod plugin that reveals ranks of all players in server for player who presses tab.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -722,7 +756,7 @@
             {
               "node_type": "item",
               "title": "Interesting-exe/CS2Fixes-RampbugFix",
-              "description": "⭐ 35 ⏱️ updated 1 month ago Minimizes rampbugs. This plugin isn't perfect and rampbugs will continue to occur until Valve decides to finally fix them.",
+              "description": "⭐ 35 ⏱️ updated 2 months ago Minimizes rampbugs. This plugin isn't perfect and rampbugs will continue to occur until Valve decides to finally fix them.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -743,7 +777,7 @@
             {
               "node_type": "item",
               "title": "XBribo/CS2-Bot-Hider",
-              "description": "⭐ 35 ⏱️ updated 22 minutes ago CS2-Bot-Hider is a plugins that can disguise CS2 bots as real players.",
+              "description": "⭐ 34 ⏱️ updated 1 week ago CS2-Bot-Hider is a plugins that can disguise CS2 bots as real players.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -752,11 +786,11 @@
                 "id": 1254215152,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-02T01:10:27Z",
+                "last_commit": "2026-12-22T01:10:03Z",
                 "open_issues": 1,
                 "owner": "XBribo",
                 "repo": "CS2-Bot-Hider",
-                "stars": 35,
+                "stars": 34,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:11:37.915Z"
@@ -764,7 +798,7 @@
             {
               "node_type": "item",
               "title": "Source2ZE/AcceleratorCS2",
-              "description": "⭐ 32 ⏱️ updated 6 days ago A plugin that generate a crash dump when there's a crash.",
+              "description": "⭐ 32 ⏱️ updated 1 month ago A plugin that generate a crash dump when there's a crash.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -785,7 +819,7 @@
             {
               "node_type": "item",
               "title": "XBribo/CS2-Bot-Controller",
-              "description": "⭐ 30 ⏱️ updated 22 minutes ago CS2-Bot-Controller(CS2-Bot-Mimic2) is a plugin that takes control of a bot's behaviour.",
+              "description": "⭐ 32 ⏱️ updated 1 week ago CS2-Bot-Controller(CS2-Bot-Mimic2) is a plugin that takes control of a bot's behaviour.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -794,11 +828,11 @@
                 "id": 1246881059,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-02T01:09:41Z",
-                "open_issues": 2,
+                "last_commit": "2026-12-22T01:09:20Z",
+                "open_issues": 0,
                 "owner": "XBribo",
                 "repo": "CS2-Bot-Controller",
-                "stars": 30,
+                "stars": 32,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:11:37.915Z"
@@ -806,7 +840,7 @@
             {
               "node_type": "item",
               "title": "GAMMACASE/Source2SchemaDumper",
-              "description": "⭐ 28 ⏱️ updated 1 month ago A plugin that can dump the schemas and generate a header file.",
+              "description": "⭐ 30 ⏱️ updated 2 months ago A plugin that can dump the schemas and generate a header file.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -819,7 +853,7 @@
                 "open_issues": 0,
                 "owner": "GAMMACASE",
                 "repo": "Source2SchemaDumper",
-                "stars": 28,
+                "stars": 30,
                 "topics": [
                   "cpp",
                   "cs2",
@@ -845,7 +879,7 @@
             {
               "node_type": "item",
               "title": "Cruze03/GameBanFix",
-              "description": "⭐ 24 ⏱️ updated 1 month ago Fixes issue where if a player with game ban joins, other players even without a ban are then unable to join.",
+              "description": "⭐ 24 ⏱️ updated 2 months ago Fixes issue where if a player with game ban joins, other players even without a ban are then unable to join.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -873,7 +907,7 @@
             {
               "node_type": "item",
               "title": "samyycX/Audio",
-              "description": "⭐ 17 ⏱️ updated 1 month ago A demo and a metamod lib to provide similar functions to the previous SM-Ext-Audio extension in csgo, that is, sending custom audio streams such as a song through a bot's voice chat.",
+              "description": "⭐ 17 ⏱️ updated 2 months ago A demo and a metamod lib to provide similar functions to the previous SM-Ext-Audio extension in csgo, that is, sending custom audio streams such as a song through a bot's voice chat.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -901,7 +935,7 @@
             {
               "node_type": "item",
               "title": "shobhit-pathak/MatchZy",
-              "description": "⭐ 510 ⏱️ updated 2 weeks ago MatchZy is a plugin for CS2 (Counter Strike 2) for running and managing practice/pugs/scrims/matches with easy configuration!",
+              "description": "⭐ 515 ⏱️ updated 1 month ago MatchZy is a plugin for CS2 (Counter Strike 2) for running and managing practice/pugs/scrims/matches with easy configuration!",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -911,10 +945,10 @@
                 "language": "C#",
                 "license": "MIT",
                 "last_commit": "2026-11-13T17:13:34Z",
-                "open_issues": 152,
+                "open_issues": 160,
                 "owner": "shobhit-pathak",
                 "repo": "MatchZy",
-                "stars": 510,
+                "stars": 515,
                 "topics": [
                   "counter-strike",
                   "counter-strike-2",
@@ -941,7 +975,7 @@
             {
               "node_type": "item",
               "title": "Nereziel/cs2-WeaponPaints",
-              "description": "⭐ 422 ⏱️ updated 1 day ago A plugin to change weapon paints, gloves, agents and etc.",
+              "description": "⭐ 422 ⏱️ updated 4 days ago A plugin to change weapon paints, gloves, agents and etc.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -950,8 +984,8 @@
                 "id": 714705624,
                 "language": "C#",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T05:39:14Z",
-                "open_issues": 9,
+                "last_commit": "2026-12-28T05:33:08Z",
+                "open_issues": 5,
                 "owner": "Nereziel",
                 "repo": "cs2-WeaponPaints",
                 "stars": 422,
@@ -962,7 +996,7 @@
             {
               "node_type": "item",
               "title": "B3none/cs2-retakes",
-              "description": "⭐ 323 ⏱️ updated 5 days ago CS2 implementation of retakes written in C# for CounterStrikeSharp. Based on the version for CS:GO by Splewis.",
+              "description": "⭐ 322 ⏱️ updated 3 weeks ago CS2 implementation of retakes written in C# for CounterStrikeSharp. Based on the version for CS:GO by Splewis.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -971,11 +1005,11 @@
                 "id": 733595280,
                 "language": "C#",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-25T18:50:45Z",
-                "open_issues": 3,
+                "last_commit": "2026-12-08T19:33:03Z",
+                "open_issues": 5,
                 "owner": "B3none",
                 "repo": "cs2-retakes",
-                "stars": 323,
+                "stars": 322,
                 "topics": [
                   "counter-strike-2",
                   "counterstrikesharp",
@@ -990,7 +1024,7 @@
             {
               "node_type": "item",
               "title": "daffyyyy/CS2-SimpleAdmin",
-              "description": "⭐ 190 ⏱️ updated 6 days ago Manage your Counter-Strike 2 server with simple commands!",
+              "description": "⭐ 191 ⏱️ updated 1 month ago Manage your Counter-Strike 2 server with simple commands!",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1000,10 +1034,10 @@
                 "language": "C#",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-25T12:26:49Z",
-                "open_issues": 66,
+                "open_issues": 64,
                 "owner": "daffyyyy",
                 "repo": "CS2-SimpleAdmin",
-                "stars": 190,
+                "stars": 191,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:11:37.915Z"
@@ -1011,7 +1045,7 @@
             {
               "node_type": "item",
               "title": "counterstrikesharp-panel/css-bans",
-              "description": "⭐ 146 ⏱️ updated 1 month ago CSS-BANS is an admin web panel for Counter-Strike 2, powered by CounterStrikeSharp.",
+              "description": "⭐ 145 ⏱️ updated 3 days ago CSS-BANS is an admin web panel for Counter-Strike 2, powered by CounterStrikeSharp.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1020,11 +1054,11 @@
                 "id": 786126627,
                 "language": "SCSS",
                 "license": null,
-                "last_commit": "2026-10-07T15:21:22Z",
+                "last_commit": "2026-12-29T00:43:38Z",
                 "open_issues": 13,
                 "owner": "counterstrikesharp-panel",
                 "repo": "css-bans",
-                "stars": 146,
+                "stars": 145,
                 "topics": [
                   "admin-panel",
                   "counter-strike-2",
@@ -1045,7 +1079,7 @@
             {
               "node_type": "item",
               "title": "samyycX/CS2-PlayerModelChanger",
-              "description": "⭐ 137 ⏱️ updated 1 month ago A cssharp plugin to change player models.",
+              "description": "⭐ 137 ⏱️ updated 2 months ago A cssharp plugin to change player models.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1074,7 +1108,7 @@
             {
               "node_type": "item",
               "title": "NockyCZ/CS2-Deathmatch",
-              "description": "⭐ 136 ⏱️ updated 1 month ago A plugin to implement deathmatch gamemode.",
+              "description": "⭐ 136 ⏱️ updated 1 week ago A plugin to implement deathmatch gamemode.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1083,7 +1117,7 @@
                 "id": 732845926,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-10-09T15:41:48Z",
+                "last_commit": "2026-12-22T21:01:50Z",
                 "open_issues": 3,
                 "owner": "NockyCZ",
                 "repo": "CS2-Deathmatch",
@@ -1104,7 +1138,7 @@
             {
               "node_type": "item",
               "title": "NiGHT757/AFKManager",
-              "description": "⭐ 86 ⏱️ updated 1 year ago AFK Manager plugin for CS2 based on player-checker by sazonische from CS:GO.",
+              "description": "⭐ 85 ⏱️ updated 1 year ago AFK Manager plugin for CS2 based on player-checker by sazonische from CS:GO.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1117,7 +1151,7 @@
                 "open_issues": 4,
                 "owner": "NiGHT757",
                 "repo": "AFKManager",
-                "stars": 86,
+                "stars": 85,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:11:37.915Z"
@@ -1125,7 +1159,7 @@
             {
               "node_type": "item",
               "title": "partiusfabaa/cs2-VIPCore",
-              "description": "⭐ 79 ⏱️ updated 1 week ago A vip plugin for cs2.",
+              "description": "⭐ 81 ⏱️ updated 1 week ago A vip plugin for cs2.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1134,11 +1168,11 @@
                 "id": 719620787,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-11-23T07:54:23Z",
+                "last_commit": "2026-12-18T15:18:11Z",
                 "open_issues": 36,
                 "owner": "partiusfabaa",
                 "repo": "cs2-VIPCore",
-                "stars": 79,
+                "stars": 81,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:11:37.915Z"
@@ -1146,7 +1180,7 @@
             {
               "node_type": "item",
               "title": "Cruze03/FortniteEmotesNDances",
-              "description": "⭐ 78 ⏱️ updated 2 months ago This plugin allows players to use Emotes & Dances just like Fortnite.",
+              "description": "⭐ 78 ⏱️ updated 3 months ago This plugin allows players to use Emotes & Dances just like Fortnite.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1175,7 +1209,7 @@
             {
               "node_type": "item",
               "title": "oqyh/cs2-Game-Manager-GoldKingZ",
-              "description": "⭐ 72 ⏱️ updated 4 months ago Block/Hide unnecessaries in game.",
+              "description": "⭐ 73 ⏱️ updated 5 months ago Block/Hide unnecessaries in game.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1188,7 +1222,7 @@
                 "open_issues": 1,
                 "owner": "oqyh",
                 "repo": "cs2-Game-Manager-GoldKingZ",
-                "stars": 72,
+                "stars": 73,
                 "topics": [
                   "block",
                   "body",
@@ -1216,29 +1250,8 @@
             },
             {
               "node_type": "item",
-              "title": "partiusfabaa/cs2-ranks",
-              "description": "⭐ 69 ⏱️ updated 1 year ago Each player is assigned a rank based on their accumulated experience points. Ranks range from \"None\" to the prestigious \"The Global Elite.\"",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": null,
-                "homepage": null,
-                "id": 724276061,
-                "language": "C#",
-                "license": null,
-                "last_commit": "2025-08-05T19:46:35Z",
-                "open_issues": 48,
-                "owner": "partiusfabaa",
-                "repo": "cs2-ranks",
-                "stars": 69,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T21:11:37.915Z"
-            },
-            {
-              "node_type": "item",
               "title": "B3none/cs2-instadefuse",
-              "description": "⭐ 69 ⏱️ updated 1 month ago A plugin that allows players to instantly defuse the bomb.",
+              "description": "⭐ 71 ⏱️ updated 2 months ago A plugin that allows players to instantly defuse the bomb.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1251,7 +1264,7 @@
                 "open_issues": 3,
                 "owner": "B3none",
                 "repo": "cs2-instadefuse",
-                "stars": 69,
+                "stars": 71,
                 "topics": [
                   "counterstrikesharp",
                   "cs2",
@@ -1263,8 +1276,29 @@
             },
             {
               "node_type": "item",
+              "title": "partiusfabaa/cs2-ranks",
+              "description": "⭐ 68 ⏱️ updated 1 year ago Each player is assigned a rank based on their accumulated experience points. Ranks range from \"None\" to the prestigious \"The Global Elite.\"",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 724276061,
+                "language": "C#",
+                "license": null,
+                "last_commit": "2025-08-05T19:46:35Z",
+                "open_issues": 48,
+                "owner": "partiusfabaa",
+                "repo": "cs2-ranks",
+                "stars": 68,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T21:11:37.915Z"
+            },
+            {
+              "node_type": "item",
               "title": "Oz-Lin/cs2-rockthevote",
-              "description": "⭐ 65 ⏱️ updated 2 weeks ago General purpose map voting plugin, started as a simple RTV and now has more features.",
+              "description": "⭐ 65 ⏱️ updated 1 month ago General purpose map voting plugin, started as a simple RTV and now has more features.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1285,7 +1319,7 @@
             {
               "node_type": "item",
               "title": "Lan2Play/PugSharp",
-              "description": "⭐ 61 ⏱️ updated 9 months ago Pugsharp is a PUG System Plugin for CS2 based on the awesome CounterStrikeSharp by roflmuffin.",
+              "description": "⭐ 61 ⏱️ updated 10 months ago Pugsharp is a PUG System Plugin for CS2 based on the awesome CounterStrikeSharp by roflmuffin.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1306,7 +1340,7 @@
             {
               "node_type": "item",
               "title": "daffyyyy/CS2-Tags",
-              "description": "⭐ 59 ⏱️ updated 1 year ago Adds tags to the server that can be easily edited, tags can be assigned via permission or steamid64.",
+              "description": "⭐ 60 ⏱️ updated 1 year ago Adds tags to the server that can be easily edited, tags can be assigned via permission or steamid64.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1319,7 +1353,7 @@
                 "open_issues": 14,
                 "owner": "daffyyyy",
                 "repo": "CS2-Tags",
-                "stars": 59,
+                "stars": 60,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:11:37.915Z"
@@ -1327,7 +1361,7 @@
             {
               "node_type": "item",
               "title": "CounterStrike2-Plugins-Archive/cs2-tags",
-              "description": "⭐ 50 ⏱️ updated 1 year ago A tag plugin designed to enhance your CS2 experience with a dynamic tagging system. Customise and manage player tags effortlessly for a more interactive and engaging game environment.",
+              "description": "⭐ 51 ⏱️ updated 1 year ago A tag plugin designed to enhance your CS2 experience with a dynamic tagging system. Customise and manage player tags effortlessly for a more interactive and engaging game environment.",
               "children": [],
               "repo_info": {
                 "archived": true,
@@ -1340,7 +1374,7 @@
                 "open_issues": 3,
                 "owner": "CounterStrike2-Plugins-Archive",
                 "repo": "cs2-tags",
-                "stars": 50,
+                "stars": 51,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:11:37.915Z"
@@ -1348,7 +1382,7 @@
             {
               "node_type": "item",
               "title": "schwarper/CS2MenuManager",
-              "description": "⭐ 49 ⏱️ updated 4 months ago CS2MenuManager is a modern, extensible and easy to use menu system for Counter-Strike 2 based on the CounterStrikeSharp library.",
+              "description": "⭐ 49 ⏱️ updated 5 months ago CS2MenuManager is a modern, extensible and easy to use menu system for Counter-Strike 2 based on the CounterStrikeSharp library.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1396,7 +1430,7 @@
             {
               "node_type": "item",
               "title": "HvH-gg/CS2-Essentials",
-              "description": "⭐ 38 ⏱️ updated 2 weeks ago It includes basic features like reset score and rage quit as well as optional restrictions for weapons, friendly fire, rapid fire and other exploit/crash fixes.",
+              "description": "⭐ 38 ⏱️ updated 1 month ago It includes basic features like reset score and rage quit as well as optional restrictions for weapons, friendly fire, rapid fire and other exploit/crash fixes.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1448,7 +1482,7 @@
             {
               "node_type": "item",
               "title": "schwarper/CS2TraceRay",
-              "description": "⭐ 37 ⏱️ updated 8 months ago A trace ray library developed for use in Counter Strike 2, in conjunction with the CounterStrikeSharp API. This enables the use of trace ray with TraceMask, Contents and skip enums.",
+              "description": "⭐ 37 ⏱️ updated 9 months ago A trace ray library developed for use in Counter Strike 2, in conjunction with the CounterStrikeSharp API. This enables the use of trace ray with TraceMask, Contents and skip enums.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1508,7 +1542,7 @@
             {
               "node_type": "item",
               "title": "darkerz7/EntWatchSharp",
-              "description": "⭐ 32 ⏱️ updated 1 month ago Notify players about entity interactions.",
+              "description": "⭐ 32 ⏱️ updated 2 months ago Notify players about entity interactions.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1529,7 +1563,7 @@
             {
               "node_type": "item",
               "title": "oqyh/cs2-Connect-Disconnect-Sound-GoldKingZ",
-              "description": "⭐ 32 ⏱️ updated 10 months ago Emit a sound when a player connects or disconnects.",
+              "description": "⭐ 31 ⏱️ updated 11 months ago Emit a sound when a player connects or disconnects.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1542,7 +1576,7 @@
                 "open_issues": 0,
                 "owner": "oqyh",
                 "repo": "cs2-Connect-Disconnect-Sound-GoldKingZ",
-                "stars": 32,
+                "stars": 31,
                 "topics": [
                   "city",
                   "connect",
@@ -1564,7 +1598,7 @@
             {
               "node_type": "item",
               "title": "ssypchenko/cs2-gungame",
-              "description": "⭐ 30 ⏱️ updated 18 hours ago GunGame is a gameplay plugin inspired by the SourceMode GunGame plugin.",
+              "description": "⭐ 30 ⏱️ updated 3 weeks ago GunGame is a gameplay plugin inspired by the SourceMode GunGame plugin.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1573,7 +1607,7 @@
                 "id": 735708965,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-11-30T21:24:51Z",
+                "last_commit": "2026-12-06T17:53:30Z",
                 "open_issues": 1,
                 "owner": "ssypchenko",
                 "repo": "cs2-gungame",
@@ -1585,7 +1619,7 @@
             {
               "node_type": "item",
               "title": "R0mz1k/css-C4-Timer",
-              "description": "⭐ 30 ⏱️ updated 1 month ago This plugin adds countdown to c4 bomb explosion to your server.",
+              "description": "⭐ 30 ⏱️ updated 2 months ago This plugin adds countdown to c4 bomb explosion to your server.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1610,8 +1644,34 @@
             },
             {
               "node_type": "item",
+              "title": "wiruwiru/AutomaticAds-CS2",
+              "description": "⭐ 23 ⏱️ updated 1 week ago This plugin allows you to schedule and display announcements in the chat at customizable intervals. Each announcement is accompanied by a brief sound effect to capture players' attention seamlessly.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Allows server administrators to configure an advertisement to be sent automatically, at the moment of sending it, a sound is also played so that users pay attention to the advertisement. (for CounterStrikeSharp)",
+                "homepage": null,
+                "id": 865036038,
+                "language": "C#",
+                "license": "GPL-3.0",
+                "last_commit": "2026-12-19T15:44:01Z",
+                "open_issues": 2,
+                "owner": "wiruwiru",
+                "repo": "AutomaticAds-CS2",
+                "stars": 23,
+                "topics": [
+                  "counter-strike-2",
+                  "counterstrikesharp",
+                  "cs2",
+                  "metamod"
+                ]
+              },
+              "first_seen": "2026-08-28T21:11:37.915Z"
+            },
+            {
+              "node_type": "item",
               "title": "Kandru/cs2-update-manager",
-              "description": "⭐ 23 ⏱️ updated 6 months ago The Plugin Update Manager is a plugin for Counter-Strike 2 designed to automatically update all your other plugins.",
+              "description": "⭐ 23 ⏱️ updated 7 months ago The Plugin Update Manager is a plugin for Counter-Strike 2 designed to automatically update all your other plugins.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1633,8 +1693,8 @@
             },
             {
               "node_type": "item",
-              "title": "ugurhn/ThirdPerson-WIP",
-              "description": "⭐ 23 ⏱️ updated 1 year ago WIP ThirdPerson plugin for CS2 expect bugs.",
+              "title": "ugurhn/CS2-ThirdPerson",
+              "description": "⭐ 23 ⏱️ updated 1 week ago WIP ThirdPerson plugin for CS2 expect bugs.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1643,10 +1703,10 @@
                 "id": 783414643,
                 "language": "C#",
                 "license": "GPL-3.0",
-                "last_commit": "2025-01-05T11:13:02Z",
-                "open_issues": 2,
+                "last_commit": "2026-12-22T16:59:27Z",
+                "open_issues": 1,
                 "owner": "ugurhn",
-                "repo": "ThirdPerson-WIP",
+                "repo": "CS2-ThirdPerson",
                 "stars": 23,
                 "topics": []
               },
@@ -1655,7 +1715,7 @@
             {
               "node_type": "item",
               "title": "Cruze03/Clientprefs",
-              "description": "⭐ 22 ⏱️ updated 9 months ago This plugin exposes some natives for developers to save player data to SQLite / MySQL without actually adding sql code to your plugin giving developers easy access to save player cookie to database.",
+              "description": "⭐ 22 ⏱️ updated 10 months ago This plugin exposes some natives for developers to save player data to SQLite / MySQL without actually adding sql code to your plugin giving developers easy access to save player cookie to database.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1672,32 +1732,6 @@
                 "topics": [
                   "counterstrikesharp",
                   "cs2"
-                ]
-              },
-              "first_seen": "2026-08-28T21:11:37.915Z"
-            },
-            {
-              "node_type": "item",
-              "title": "wiruwiru/AutomaticAds-CS2",
-              "description": "⭐ 22 ⏱️ updated 4 months ago This plugin allows you to schedule and display announcements in the chat at customizable intervals. Each announcement is accompanied by a brief sound effect to capture players' attention seamlessly.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Allows server administrators to configure an advertisement to be sent automatically, at the moment of sending it, a sound is also played so that users pay attention to the advertisement. (for CounterStrikeSharp)",
-                "homepage": null,
-                "id": 865036038,
-                "language": "C#",
-                "license": "GPL-3.0",
-                "last_commit": "2026-07-29T04:46:26Z",
-                "open_issues": 3,
-                "owner": "wiruwiru",
-                "repo": "AutomaticAds-CS2",
-                "stars": 22,
-                "topics": [
-                  "counter-strike-2",
-                  "counterstrikesharp",
-                  "cs2",
-                  "metamod"
                 ]
               },
               "first_seen": "2026-08-28T21:11:37.915Z"
@@ -1726,7 +1760,7 @@
             {
               "node_type": "item",
               "title": "Kandru/cs2-roll-the-dice",
-              "description": "⭐ 21 ⏱️ updated 1 month ago This plugin lets your players roll the dice each round (at any time during an round) to get either a positive or negative effect for the current round.",
+              "description": "⭐ 21 ⏱️ updated 2 months ago This plugin lets your players roll the dice each round (at any time during an round) to get either a positive or negative effect for the current round.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1736,7 +1770,7 @@
                 "language": "C#",
                 "license": "GPL-3.0",
                 "last_commit": "2026-10-30T19:30:32Z",
-                "open_issues": 4,
+                "open_issues": 7,
                 "owner": "Kandru",
                 "repo": "cs2-roll-the-dice",
                 "stars": 21,
@@ -1749,7 +1783,7 @@
             {
               "node_type": "item",
               "title": "Kandru/cs2-quake-sounds",
-              "description": "⭐ 20 ⏱️ updated 3 months ago This is a simple Quake Sound plugin for your server. It supports all types of sounds - only a workshop addon is necessesary.",
+              "description": "⭐ 21 ⏱️ updated 4 months ago This is a simple Quake Sound plugin for your server. It supports all types of sounds - only a workshop addon is necessesary.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1759,10 +1793,10 @@
                 "language": "C#",
                 "license": "GPL-3.0",
                 "last_commit": "2026-08-11T10:05:00Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "Kandru",
                 "repo": "cs2-quake-sounds",
-                "stars": 20,
+                "stars": 21,
                 "topics": [
                   "cssharp"
                 ]
@@ -1771,8 +1805,29 @@
             },
             {
               "node_type": "item",
+              "title": "samyycX/CS2-SkyboxChanger",
+              "description": "⭐ 20 ⏱️ updated 2 months ago A plugin allow player to change their own skybox material, color and brightness on every map dynamically and seamlessly.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 895196358,
+                "language": "C#",
+                "license": "GPL-3.0",
+                "last_commit": "2026-10-09T05:48:56Z",
+                "open_issues": 3,
+                "owner": "samyycX",
+                "repo": "CS2-SkyboxChanger",
+                "stars": 20,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T21:11:37.915Z"
+            },
+            {
+              "node_type": "item",
               "title": "zakriamansoor47/SLAYER_Duel",
-              "description": "⭐ 19 ⏱️ updated 3 months ago This plugin allows players to do 1vs1 duel.",
+              "description": "⭐ 19 ⏱️ updated 4 months ago This plugin allows players to do 1vs1 duel.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1792,55 +1847,8 @@
             },
             {
               "node_type": "item",
-              "title": "samyycX/CS2-SkyboxChanger",
-              "description": "⭐ 19 ⏱️ updated 1 month ago A plugin allow player to change their own skybox material, color and brightness on every map dynamically and seamlessly.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": null,
-                "homepage": null,
-                "id": 895196358,
-                "language": "C#",
-                "license": "GPL-3.0",
-                "last_commit": "2026-10-09T05:48:56Z",
-                "open_issues": 3,
-                "owner": "samyycX",
-                "repo": "CS2-SkyboxChanger",
-                "stars": 19,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T21:11:37.915Z"
-            },
-            {
-              "node_type": "item",
-              "title": "KillStr3aK/CS2-AntiDLL",
-              "description": "⭐ 19 ⏱️ updated 1 year ago This plugin is similar to the CS:GO version.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": null,
-                "homepage": null,
-                "id": 928106792,
-                "language": "C#",
-                "license": "AGPL-3.0",
-                "last_commit": "2025-04-03T21:24:55Z",
-                "open_issues": 1,
-                "owner": "KillStr3aK",
-                "repo": "CS2-AntiDLL",
-                "stars": 19,
-                "topics": [
-                  "antidll",
-                  "cs2",
-                  "cssharp",
-                  "dll"
-                ]
-              },
-              "first_seen": "2026-08-28T21:11:37.915Z"
-            },
-            {
-              "node_type": "item",
               "title": "qstage/CS2-FixRandomSpawn",
-              "description": "⭐ 19 ⏱️ updated 1 month ago Fixes convar for any game mode.",
+              "description": "⭐ 19 ⏱️ updated 2 months ago Fixes convar for any game mode.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1850,7 +1858,7 @@
                 "language": "C#",
                 "license": null,
                 "last_commit": "2026-10-05T17:53:31Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "qstage",
                 "repo": "CS2-FixRandomSpawn",
                 "stars": 19,
@@ -1861,7 +1869,7 @@
             {
               "node_type": "item",
               "title": "KKNecmi/ThirdPerson-Revamped",
-              "description": "⭐ 19 ⏱️ updated 3 months ago A modern, improved third-person camera plugin for Counter-Strike 2.",
+              "description": "⭐ 19 ⏱️ updated 4 months ago A modern, improved third-person camera plugin for Counter-Strike 2.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1888,7 +1896,7 @@
             {
               "node_type": "item",
               "title": "PhantomYopta/CS2_Speedometer",
-              "description": "⭐ 19 ⏱️ updated 2 years ago Just a speedometer for CS2.",
+              "description": "⭐ 19 ⏱️ updated 3 years ago Just a speedometer for CS2.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1909,7 +1917,7 @@
             {
               "node_type": "item",
               "title": "samyycX/CSSharpPatcher",
-              "description": "⭐ 18 ⏱️ updated 1 month ago A plugin with various patches for cs2.",
+              "description": "⭐ 18 ⏱️ updated 2 months ago A plugin with various patches for cs2.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1929,8 +1937,55 @@
             },
             {
               "node_type": "item",
+              "title": "KillStr3aK/CS2-AntiDLL",
+              "description": "⭐ 18 ⏱️ updated 1 year ago This plugin is similar to the CS:GO version.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 928106792,
+                "language": "C#",
+                "license": "AGPL-3.0",
+                "last_commit": "2025-04-03T21:24:55Z",
+                "open_issues": 1,
+                "owner": "KillStr3aK",
+                "repo": "CS2-AntiDLL",
+                "stars": 18,
+                "topics": [
+                  "antidll",
+                  "cs2",
+                  "cssharp",
+                  "dll"
+                ]
+              },
+              "first_seen": "2026-08-28T21:11:37.915Z"
+            },
+            {
+              "node_type": "item",
+              "title": "schwarper/cs2-store",
+              "description": "⭐ 17 ⏱️ updated 5 months ago A store plugin designed to enhance your gameplay by providing a dynamic credit system that allows players to purchase essential items directly from the store.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A store plugin which designed to enhance your gameplay by providing a dynamic credit system that allows you to purchase essential items directly from the store.",
+                "homepage": "Discord:schwarper",
+                "id": 773738834,
+                "language": "C#",
+                "license": "GPL-3.0",
+                "last_commit": "2026-07-19T08:27:49Z",
+                "open_issues": 4,
+                "owner": "schwarper",
+                "repo": "cs2-store",
+                "stars": 17,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T21:11:37.915Z"
+            },
+            {
+              "node_type": "item",
               "title": "Letaryat/CS2-Poor-MapPropAds",
-              "description": "⭐ 17 ⏱️ updated 11 months ago This plugin allows for server owners to create billboard type advertisements that are placed on wall.",
+              "description": "⭐ 17 ⏱️ updated 1 year ago This plugin allows for server owners to create billboard type advertisements that are placed on wall.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1951,7 +2006,7 @@
             {
               "node_type": "item",
               "title": "mister-keno/advanced-ff-cs2",
-              "description": "⭐ 17 ⏱️ updated 7 months ago This plugin implements advanced control of friendly fire.",
+              "description": "⭐ 17 ⏱️ updated 8 months ago This plugin implements advanced control of friendly fire.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1972,7 +2027,7 @@
             {
               "node_type": "item",
               "title": "HvH-gg/TeleportFix",
-              "description": "⭐ 17 ⏱️ updated 2 weeks ago CounterStrikeSharp plugin to fix the teleport/airstuck/crash exploit.",
+              "description": "⭐ 17 ⏱️ updated 1 month ago CounterStrikeSharp plugin to fix the teleport/airstuck/crash exploit.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2037,29 +2092,8 @@
             },
             {
               "node_type": "item",
-              "title": "schwarper/cs2-store",
-              "description": "⭐ 15 ⏱️ updated 4 months ago A store plugin designed to enhance your gameplay by providing a dynamic credit system that allows players to purchase essential items directly from the store.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "A store plugin which designed to enhance your gameplay by providing a dynamic credit system that allows you to purchase essential items directly from the store.",
-                "homepage": "Discord:schwarper",
-                "id": 773738834,
-                "language": "C#",
-                "license": "GPL-3.0",
-                "last_commit": "2026-07-19T08:27:49Z",
-                "open_issues": 4,
-                "owner": "schwarper",
-                "repo": "cs2-store",
-                "stars": 15,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T21:11:37.915Z"
-            },
-            {
-              "node_type": "item",
               "title": "K4ryuu/K4-AlwaysWeaponSkins",
-              "description": "⭐ 15 ⏱️ updated 9 months ago This plugin enhances weapon skin visibility by ensuring your equipped Steam inventory skins are displayed consistently across both teams.",
+              "description": "⭐ 15 ⏱️ updated 10 months ago This plugin enhances weapon skin visibility by ensuring your equipped Steam inventory skins are displayed consistently across both teams.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2079,29 +2113,8 @@
             },
             {
               "node_type": "item",
-              "title": "asapverneri/CS2-Playervotes",
-              "description": "⭐ 15 ⏱️ updated 12 months ago Lightweight and efficient voting system for CS2 without anything pointless, allowing players to initiate votes for kicking, banning, and muting players.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Lightweight and efficient voting system for CS2 without anything pointless",
-                "homepage": null,
-                "id": 941667127,
-                "language": "C#",
-                "license": "GPL-3.0",
-                "last_commit": "2025-12-03T09:48:39Z",
-                "open_issues": 0,
-                "owner": "asapverneri",
-                "repo": "CS2-Playervotes",
-                "stars": 15,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T21:11:37.915Z"
-            },
-            {
-              "node_type": "item",
               "title": "T3Marius/T3Menu-API",
-              "description": "⭐ 14 ⏱️ updated 10 months ago T3Menu-API is a plugin created on counterstrikesharp with purpose of creating a better, refined menu controlled with player buttons.",
+              "description": "⭐ 14 ⏱️ updated 11 months ago T3Menu-API is a plugin created on counterstrikesharp with purpose of creating a better, refined menu controlled with player buttons.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2116,6 +2129,50 @@
                 "repo": "T3Menu-API",
                 "stars": 14,
                 "topics": []
+              },
+              "first_seen": "2026-08-28T21:11:37.915Z"
+            },
+            {
+              "node_type": "item",
+              "title": "asapverneri/CS2-Playervotes",
+              "description": "⭐ 14 ⏱️ updated 1 year ago Lightweight and efficient voting system for CS2 without anything pointless, allowing players to initiate votes for kicking, banning, and muting players.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Lightweight and efficient voting system for CS2 without anything pointless",
+                "homepage": null,
+                "id": 941667127,
+                "language": "C#",
+                "license": "GPL-3.0",
+                "last_commit": "2025-12-03T09:48:39Z",
+                "open_issues": 0,
+                "owner": "asapverneri",
+                "repo": "CS2-Playervotes",
+                "stars": 14,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T21:11:37.915Z"
+            },
+            {
+              "node_type": "item",
+              "title": "B3none/cs2-instaplant",
+              "description": "⭐ 14 ⏱️ updated 2 years ago Plant the bomb instantly as a terrorist.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Allows terrorists to plant the bomb instantly",
+                "homepage": null,
+                "id": 736086245,
+                "language": "C#",
+                "license": "GPL-3.0",
+                "last_commit": "2024-01-13T23:00:15Z",
+                "open_issues": 1,
+                "owner": "B3none",
+                "repo": "cs2-instaplant",
+                "stars": 14,
+                "topics": [
+                  "cssharp"
+                ]
               },
               "first_seen": "2026-08-28T21:11:37.915Z"
             },
@@ -2143,7 +2200,7 @@
             {
               "node_type": "item",
               "title": "Kandru/cs2-challenges",
-              "description": "⭐ 13 ⏱️ updated 1 month ago This plugin allows you to create Challenges for players. Challenges are tasks that players need to complete within a certain time frame (e.g., daily, weekly, monthly).",
+              "description": "⭐ 13 ⏱️ updated 2 months ago This plugin allows you to create Challenges for players. Challenges are tasks that players need to complete within a certain time frame (e.g., daily, weekly, monthly).",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2166,7 +2223,7 @@
             {
               "node_type": "item",
               "title": "Kandru/cs2-demo-recorder",
-              "description": "⭐ 13 ⏱️ updated 6 months ago This tool automatically start a recording whenever someone is on your server. It makes sure to stop the recording before the level is being changed.",
+              "description": "⭐ 13 ⏱️ updated 7 months ago This tool automatically start a recording whenever someone is on your server. It makes sure to stop the recording before the level is being changed.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2188,31 +2245,8 @@
             },
             {
               "node_type": "item",
-              "title": "B3none/cs2-instaplant",
-              "description": "⭐ 13 ⏱️ updated 2 years ago Plant the bomb instantly as a terrorist.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Allows terrorists to plant the bomb instantly",
-                "homepage": null,
-                "id": 736086245,
-                "language": "C#",
-                "license": "GPL-3.0",
-                "last_commit": "2024-01-13T23:00:15Z",
-                "open_issues": 1,
-                "owner": "B3none",
-                "repo": "cs2-instaplant",
-                "stars": 13,
-                "topics": [
-                  "cssharp"
-                ]
-              },
-              "first_seen": "2026-08-28T21:11:37.915Z"
-            },
-            {
-              "node_type": "item",
               "title": "zakriamansoor47/SLAYER_AntiCamp",
-              "description": "⭐ 11 ⏱️ updated 3 months ago This plugin detect player who is camping for a specific time.",
+              "description": "⭐ 11 ⏱️ updated 4 months ago This plugin detect player who is camping for a specific time.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2233,7 +2267,7 @@
             {
               "node_type": "item",
               "title": "HvH-gg/RapidFireFix",
-              "description": "⭐ 11 ⏱️ updated 2 weeks ago CounterStrikeSharp plugin to handle rapid fire in CS2.",
+              "description": "⭐ 11 ⏱️ updated 1 month ago CounterStrikeSharp plugin to handle rapid fire in CS2.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2296,7 +2330,7 @@
             {
               "node_type": "item",
               "title": "darkerz7/CS2-EntityFix",
-              "description": "⭐ 10 ⏱️ updated 2 months ago Fixes game_player_equip, game_ui, IgniteLifeTime, point_viewcontrol, trigger_gravity. Idea taken from cs2fixes.",
+              "description": "⭐ 10 ⏱️ updated 3 months ago Fixes game_player_equip, game_ui, IgniteLifeTime, point_viewcontrol, trigger_gravity. Idea taken from cs2fixes.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2317,22 +2351,23 @@
             {
               "node_type": "item",
               "title": "NeuTroNBZh/CS2-AdminTools",
-              "description": "⭐ 9 ⏱️ updated 3 months ago Admin toolkit for private/custom servers — wallhack, invisibility, god mode, speed boost and more, with CS2-SimpleAdmin menu integration.",
+              "description": "⭐ 9 ⏱️ updated 1 week ago Admin toolkit for private/custom servers — wallhack, invisibility, god mode, speed boost and more, with CS2-SimpleAdmin menu integration.",
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "CS2 CounterStrikeSharp plugin — wallhack, invisibility, god mode & admin commands for private/custom servers",
+                "description": "CS2 CounterStrikeSharp plugin for server admins: moderation view, god mode, invisibility and admin commands for private servers",
                 "homepage": null,
                 "id": 1242794859,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-08-24T12:35:21Z",
+                "last_commit": "2026-12-22T19:09:05Z",
                 "open_issues": 0,
                 "owner": "NeuTroNBZh",
                 "repo": "CS2-AdminTools",
                 "stars": 9,
                 "topics": [
                   "admin-commands",
+                  "admin-tools",
                   "counter-strike-2",
                   "counterstrikesharp",
                   "cs2",
@@ -2340,8 +2375,7 @@
                   "csharp",
                   "gaming",
                   "plugin",
-                  "portfolio",
-                  "wallhack"
+                  "portfolio"
                 ]
               },
               "first_seen": "2026-08-28T21:11:37.915Z"
@@ -2369,6 +2403,39 @@
             },
             {
               "node_type": "item",
+              "title": "nvmxre/cs2-ui-kit",
+              "description": "⭐ 9 ⏱️ updated 3 months ago Clickable, flicker-free HUD panels on the custom_hud_layout entity — one entity with per-player state, Show/Hide/SetText/SetClass and a Clicked event, plus a worked example and a list of the engine gotchas.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "CS2UIKit — Panorama UI for CounterStrikeSharp: ready-made toasts and votes in the CS2 style, your own clickable panels, the stock B key",
+                "homepage": "https://project-z0.ru/en",
+                "id": 1365675628,
+                "language": "C#",
+                "license": "MIT",
+                "last_commit": "2026-09-26T06:13:12Z",
+                "open_issues": 0,
+                "owner": "nvmxre",
+                "repo": "cs2-ui-kit",
+                "stars": 9,
+                "topics": [
+                  "counter-strike-2",
+                  "counterstrikesharp",
+                  "cs2",
+                  "csharp",
+                  "dedicated-server",
+                  "game-server",
+                  "hud",
+                  "metamod",
+                  "panorama",
+                  "source2",
+                  "ui"
+                ]
+              },
+              "first_seen": "2026-09-12T13:37:36.913Z"
+            },
+            {
+              "node_type": "item",
               "title": "TICHOJEBEC-SK/cs2-WeaponRestrict",
               "description": "⭐ 8 ⏱️ updated 1 year ago A plugin that lets you restrict weapons by rules.",
               "children": [],
@@ -2391,7 +2458,7 @@
             {
               "node_type": "item",
               "title": "darkerz7/CS2-HideTeammates",
-              "description": "⭐ 8 ⏱️ updated 4 months ago Hides Teammates on the entire map or distance.",
+              "description": "⭐ 8 ⏱️ updated 5 months ago Hides Teammates on the entire map or distance.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2412,7 +2479,7 @@
             {
               "node_type": "item",
               "title": "zakriamansoor47/SLAYER_Noscope",
-              "description": "⭐ 7 ⏱️ updated 9 months ago This plugin disables scope of scope weapons like AWP, scout, etc.",
+              "description": "⭐ 7 ⏱️ updated 10 months ago This plugin disables scope of scope weapons like AWP, scout, etc.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2433,7 +2500,7 @@
             {
               "node_type": "item",
               "title": "darkerz7/CSSharp-Fixes",
-              "description": "⭐ 7 ⏱️ updated 2 months ago CS#Fixes is a CounterStrikeSharp plugin that fixes some bugs in Counter-Strike 2 and adds some commonly requested features.",
+              "description": "⭐ 7 ⏱️ updated 3 months ago CS#Fixes is a CounterStrikeSharp plugin that fixes some bugs in Counter-Strike 2 and adds some commonly requested features.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2492,39 +2559,6 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T21:11:37.915Z"
-            },
-            {
-              "node_type": "item",
-              "title": "nvmxre/cs2-ui-kit",
-              "description": "⭐ 7 ⏱️ updated 2 months ago Clickable, flicker-free HUD panels on the custom_hud_layout entity — one entity with per-player state, Show/Hide/SetText/SetClass and a Clicked event, plus a worked example and a list of the engine gotchas.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "CS2UIKit — Panorama UI for CounterStrikeSharp: ready-made toasts and votes in the CS2 style, your own clickable panels, the stock B key",
-                "homepage": "https://project-z0.ru/en",
-                "id": 1365675628,
-                "language": "C#",
-                "license": "MIT",
-                "last_commit": "2026-09-26T06:13:12Z",
-                "open_issues": 0,
-                "owner": "nvmxre",
-                "repo": "cs2-ui-kit",
-                "stars": 7,
-                "topics": [
-                  "counter-strike-2",
-                  "counterstrikesharp",
-                  "cs2",
-                  "csharp",
-                  "dedicated-server",
-                  "game-server",
-                  "hud",
-                  "metamod",
-                  "panorama",
-                  "source2",
-                  "ui"
-                ]
-              },
-              "first_seen": "2026-09-12T13:37:36.913Z"
             },
             {
               "node_type": "item",
@@ -2613,10 +2647,10 @@
             {
               "node_type": "item",
               "title": "NeuTroNBZh/CS2-RETAKE",
-              "description": "⭐ 5 ⏱️ updated 1 month ago Feature-rich CS2 retake plugin with weapon selection menu, AWP restrictions, built-in InstaDefuse, CT kit distribution, and team scramble/queue management.",
+              "description": "⭐ 5 ⏱️ updated 2 months ago Feature-rich CS2 retake plugin with weapon selection menu, AWP restrictions, built-in InstaDefuse, CT kit distribution, and team scramble/queue management.",
               "children": [],
               "repo_info": {
-                "archived": false,
+                "archived": true,
                 "description": "[DEPRECATED] CS2 Retake V3 for CounterStrikeSharp - replaced by CS2-RetakeV4",
                 "homepage": null,
                 "id": 1185182213,
@@ -2673,7 +2707,7 @@
             {
               "node_type": "item",
               "title": "asapverneri/CS2-Gunsmenu",
-              "description": "⭐ 5 ⏱️ updated 8 months ago Up to date and lightweight gunmenu for CS2, allowing players to choose guns at any time of the round.",
+              "description": "⭐ 5 ⏱️ updated 9 months ago Up to date and lightweight gunmenu for CS2, allowing players to choose guns at any time of the round.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2715,7 +2749,7 @@
             {
               "node_type": "item",
               "title": "LeqenddC/CS2-BhopCommand",
-              "description": "⭐ 5 ⏱️ updated 3 months ago Toggles bunnyhop with !bhop and puts the server back to its previous movement settings when turned off.",
+              "description": "⭐ 5 ⏱️ updated 4 months ago Toggles bunnyhop with !bhop and puts the server back to its previous movement settings when turned off.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2745,10 +2779,10 @@
             {
               "node_type": "item",
               "title": "NeuTroNBZh/CS2-BreakerAndOpenDoor",
-              "description": "⭐ 4 ⏱️ updated 1 month ago Automatic round-start map cleanup for retake servers — opens doors and breaks windows/vents/breakables with a robust multi-pass, fallback-safe execution.",
+              "description": "⭐ 4 ⏱️ updated 2 months ago Automatic round-start map cleanup for retake servers — opens doors and breaks windows/vents/breakables with a robust multi-pass, fallback-safe execution.",
               "children": [],
               "repo_info": {
-                "archived": false,
+                "archived": true,
                 "description": "[DEPRECATED] Auto door opening and breakable cleanup for Retake V3 - now the MapCleanup module of CS2-RetakeV4",
                 "homepage": "https://github.com/NeuTroNBZh/CS2-RetakeV4",
                 "id": 1181799717,
@@ -2861,7 +2895,7 @@
             {
               "node_type": "item",
               "title": "NeuTroNBZh/CS2-AntiSlow",
-              "description": "⭐ 3 ⏱️ updated 2 months ago Blocks Shift slow-walk for targeted players, with temporary or permanent blocks and full localization support.",
+              "description": "⭐ 3 ⏱️ updated 1 week ago Blocks Shift slow-walk for targeted players, with temporary or permanent blocks and full localization support.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2870,7 +2904,7 @@
                 "id": 1224557216,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-10-02T10:08:11Z",
+                "last_commit": "2026-12-22T18:59:12Z",
                 "open_issues": 0,
                 "owner": "NeuTroNBZh",
                 "repo": "CS2-AntiSlow",
@@ -2935,7 +2969,7 @@
             {
               "node_type": "item",
               "title": "LeqenddC/CS2-OnlyHS",
-              "description": "⭐ 3 ⏱️ updated 3 months ago Toggles headshot-only damage with !onlyhs, restored automatically when turned off or on map change.",
+              "description": "⭐ 3 ⏱️ updated 4 months ago Toggles headshot-only damage with !onlyhs, restored automatically when turned off or on map change.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -2964,11 +2998,44 @@
             },
             {
               "node_type": "item",
-              "title": "NeuTroNBZh/CS2-SpawnEditor",
-              "description": "⭐ 2 ⏱️ updated 1 month ago In-game visual spawn editor companion for CS2-RETAKE — add, edit, delete and teleport to retake spawn points with live glow-pillar visualization.",
+              "title": "rconx/RconixAgent",
+              "description": "⭐ 3 ⏱️ updated 1 day ago Connects your CS2 servers to Rconix, a web panel for live monitoring, a browser RCON console, project-wide bans across servers, staff roles and player analytics.",
               "children": [],
               "repo_info": {
                 "archived": false,
+                "description": "CounterStrikeSharp plugin that connects your CS2 servers to Rconix, the web admin panel for Counter-Strike 2: web RCON, bans across all servers, admin roles, performance monitoring and player analytics.",
+                "homepage": "https://rconix.gg",
+                "id": 1393118992,
+                "language": "C#",
+                "license": "MIT",
+                "last_commit": "2026-12-30T13:35:01Z",
+                "open_issues": 1,
+                "owner": "rconx",
+                "repo": "RconixAgent",
+                "stars": 3,
+                "topics": [
+                  "admin-dashboard",
+                  "admin-live-panel",
+                  "admin-panel",
+                  "admin-plugin",
+                  "ban-system",
+                  "counter-strike",
+                  "counter-strike-2",
+                  "counterstrikesharp-plugin",
+                  "cssharp",
+                  "metamod",
+                  "rcon"
+                ]
+              },
+              "first_seen": "2027-01-01T18:15:47.776Z"
+            },
+            {
+              "node_type": "item",
+              "title": "NeuTroNBZh/CS2-SpawnEditor",
+              "description": "⭐ 2 ⏱️ updated 2 months ago In-game visual spawn editor companion for CS2-RETAKE — add, edit, delete and teleport to retake spawn points with live glow-pillar visualization.",
+              "children": [],
+              "repo_info": {
+                "archived": true,
                 "description": "[DEPRECATED] Spawn editor for CS2 Retake V3 - built into CS2-RetakeV4 (!retake edit)",
                 "homepage": "https://github.com/NeuTroNBZh/CS2-RetakeV4",
                 "id": 1284300259,
@@ -2991,7 +3058,7 @@
             {
               "node_type": "item",
               "title": "NeuTroNBZh/CS2-STATPLAY",
-              "description": "⭐ 2 ⏱️ updated 2 months ago Production-ready stats plugin — captures kills, rounds, objectives and grenades in real time, persists to MySQL, with !stats/!rank/!top commands and milestone webhooks.",
+              "description": "⭐ 2 ⏱️ updated 1 week ago Production-ready stats plugin — captures kills, rounds, objectives and grenades in real time, persists to MySQL, with !stats/!rank/!top commands and milestone webhooks.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3000,7 +3067,7 @@
                 "id": 1193877126,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-10-01T16:30:59Z",
+                "last_commit": "2026-12-22T19:08:59Z",
                 "open_issues": 0,
                 "owner": "NeuTroNBZh",
                 "repo": "CS2-STATPLAY",
@@ -3024,7 +3091,7 @@
             {
               "node_type": "item",
               "title": "NeuTroNBZh/CS2-Antibait",
-              "description": "⭐ 2 ⏱️ updated 1 month ago Through-wall glow highlight tool for retake servers — permanent admin-toggled glow plus automatic last-CT-alive highlighting.",
+              "description": "⭐ 2 ⏱️ updated 1 week ago Through-wall glow highlight tool for retake servers — permanent admin-toggled glow plus automatic last-CT-alive highlighting.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3033,7 +3100,7 @@
                 "id": 1245625004,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-10-08T09:07:48Z",
+                "last_commit": "2026-12-22T19:09:11Z",
                 "open_issues": 0,
                 "owner": "NeuTroNBZh",
                 "repo": "CS2-Antibait",
@@ -3156,7 +3223,7 @@
             {
               "node_type": "item",
               "title": "sink3x/cs2-server-admin-plugin",
-              "description": "⭐ 0 ⏱️ updated 2 weeks ago Companion plugin for a CS2 web admin panel: in-game !menu, sounds, team names and logos, clan tags and map cleanup.",
+              "description": "⭐ 0 ⏱️ updated 1 month ago Companion plugin for a CS2 web admin panel: in-game !menu, sounds, team names and logos, clan tags and map cleanup.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3196,7 +3263,7 @@
             {
               "node_type": "item",
               "title": "samyycX/WeaponSkins",
-              "description": "⭐ 36 ⏱️ updated 2 days ago A powerful swiftlys2 plugin to change player's weapon skins, knifes and gloves.",
+              "description": "⭐ 36 ⏱️ updated 1 month ago A powerful swiftlys2 plugin to change player's weapon skins, knifes and gloves.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3206,7 +3273,7 @@
                 "language": "C#",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-11-29T09:38:41Z",
-                "open_issues": 7,
+                "open_issues": 8,
                 "owner": "samyycX",
                 "repo": "WeaponSkins",
                 "stars": 36,
@@ -3217,7 +3284,7 @@
             {
               "node_type": "item",
               "title": "SwiftlyS2-Plugins/AddonsManager",
-              "description": "⭐ 20 ⏱️ updated 2 weeks ago This plugin is a port of Source2ZE's MultiAddonManager for SwiftlyS2, allowing you to use multiple workshop addons at once and have clients download them.",
+              "description": "⭐ 20 ⏱️ updated 1 week ago This plugin is a port of Source2ZE's MultiAddonManager for SwiftlyS2, allowing you to use multiple workshop addons at once and have clients download them.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3226,7 +3293,7 @@
                 "id": 1118163518,
                 "language": "C#",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-12T00:55:57Z",
+                "last_commit": "2026-12-22T15:29:40Z",
                 "open_issues": 0,
                 "owner": "SwiftlyS2-Plugins",
                 "repo": "AddonsManager",
@@ -3238,7 +3305,7 @@
             {
               "node_type": "item",
               "title": "SwiftlyS2-Plugins/MapChooser",
-              "description": "⭐ 14 ⏱️ updated 1 week ago A powerful and customizable map voting system for SwiftlyS2.",
+              "description": "⭐ 15 ⏱️ updated 3 weeks ago A powerful and customizable map voting system for SwiftlyS2.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3247,11 +3314,11 @@
                 "id": 1146751722,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-12-01T16:54:23Z",
+                "last_commit": "2026-12-08T12:58:12Z",
                 "open_issues": 0,
                 "owner": "SwiftlyS2-Plugins",
                 "repo": "MapChooser",
-                "stars": 14,
+                "stars": 15,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:11:37.915Z"
@@ -3259,7 +3326,7 @@
             {
               "node_type": "item",
               "title": "SwiftlyS2-Plugins/Admins",
-              "description": "⭐ 13 ⏱️ updated 1 week ago Base admin system for your server.",
+              "description": "⭐ 14 ⏱️ updated 3 days ago Base admin system for your server.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3268,11 +3335,11 @@
                 "id": 1091786557,
                 "language": "C#",
                 "license": null,
-                "last_commit": "2026-11-19T08:41:34Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-28T16:10:45Z",
+                "open_issues": 8,
                 "owner": "SwiftlyS2-Plugins",
                 "repo": "Admins",
-                "stars": 13,
+                "stars": 14,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:11:37.915Z"
@@ -3280,7 +3347,7 @@
             {
               "node_type": "item",
               "title": "SwiftlyS2-Plugins/Audio",
-              "description": "⭐ 8 ⏱️ updated 4 months ago A high performance VoIP audio lib for swiftlys2.",
+              "description": "⭐ 9 ⏱️ updated 3 weeks ago A high performance VoIP audio lib for swiftlys2.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3289,11 +3356,11 @@
                 "id": 1083212754,
                 "language": "C#",
                 "license": "GPL-3.0",
-                "last_commit": "2026-07-09T10:33:39Z",
+                "last_commit": "2026-12-10T12:43:41Z",
                 "open_issues": 0,
                 "owner": "SwiftlyS2-Plugins",
                 "repo": "Audio",
-                "stars": 8,
+                "stars": 9,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:11:37.915Z"
@@ -3310,8 +3377,8 @@
                 "id": 1153079441,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-11-12T18:20:35Z",
-                "open_issues": 4,
+                "last_commit": "2026-12-12T17:39:12Z",
+                "open_issues": 5,
                 "owner": "SwiftlyS2-Plugins",
                 "repo": "VIPCore",
                 "stars": 8,
@@ -3322,7 +3389,7 @@
             {
               "node_type": "item",
               "title": "SwiftlyS2-Plugins/Economy",
-              "description": "⭐ 6 ⏱️ updated 8 months ago The base economy plugin for your server.",
+              "description": "⭐ 6 ⏱️ updated 9 months ago The base economy plugin for your server.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3343,7 +3410,7 @@
             {
               "node_type": "item",
               "title": "SwiftlyS2-Plugins/Cookies",
-              "description": "⭐ 5 ⏱️ updated 2 weeks ago Server/Client persistent variables.",
+              "description": "⭐ 5 ⏱️ updated 1 month ago Server/Client persistent variables.",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -3392,7 +3459,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T08:01:38.307Z",
+    "last_updated": "2027-01-01T18:15:47.776Z",
     "original_repository_info": {
       "archived": false,
       "description": "An awesome list for all available cs2 development information, including modding frameworks, development resources, plugins and etc.",
@@ -3400,11 +3467,11 @@
       "id": 1044894376,
       "language": "Python",
       "license": null,
-      "last_commit": "2026-12-01T15:38:44Z",
-      "open_issues": 1,
+      "last_commit": "2027-01-01T06:21:14Z",
+      "open_issues": 4,
       "owner": "samyycX",
       "repo": "awesome-cs2",
-      "stars": 112,
+      "stars": 114,
       "topics": [
         "awesome",
         "awesome-list",
@@ -3415,7 +3482,7 @@
         "cs2"
       ]
     },
-    "original_repository_sha": "28e063eeae6d8a543562f97bba5bc6f3bcc054fa",
+    "original_repository_sha": "4deadfd74ec0f49d5aace001e3e1f2984460453f",
     "enhanced_repository": "enhansome/enhansome-cs2",
     "enhanced_repository_description": null,
     "title": "Awesome General with stars"
